@@ -1,4 +1,4 @@
-# Saas-onboarding-project
+
 # SaaS Landing Page + Onboarding
 
 A responsive SaaS landing page with user onboarding flow, login/signup, dashboard, and basic settings. Built using **HTML, CSS, and JavaScript**. This project is ideal for showcasing frontend skills, responsive design, and UX/UI capabilities.
@@ -61,7 +61,7 @@ A responsive SaaS landing page with user onboarding flow, login/signup, dashboar
 1. Clone the repository:
 
 ```bash
-
+https://github.com/Pandenakeerthi/Saas-onboarding-project
 ```
 
 2. Open `index.html` in your browser.
