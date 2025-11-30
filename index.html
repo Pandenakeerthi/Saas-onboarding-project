@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SuperSaaS — Landing & Onboarding</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="brand" id="logo">SuperSaaS</div>
+      <nav class="nav-links">
+        <a href="#home" data-link>Home</a>
+        <a href="#features" data-link>Features</a>
+        <a href="#pricing" data-link>Pricing</a>
+        <a href="#signup" data-link class="cta">Get Started</a>
+        <a href="#login" data-link>Login</a>
+      </nav>
+      <button id="hamburger" class="hamburger" aria-label="menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home / Hero -->
+    <section id="home" class="hero-section section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title">Simplify your team's workflows with SuperSaaS</h1>
+          <p class="lead">Collaboration, analytics and automation — all in one place.
+            Start free, upgrade when you're ready.</p>
+          <div class="hero-ctas">
+            <a href="#signup" class="btn">Get Started — Free</a>
+            <a href="#features" class="btn ghost">See Features</a>
+          </div>
+          <ul class="highlights">
+            <li>Onboarding that gets users to value fast</li>
+            <li>Responsive UI built with modern patterns</li>
+            <li>Sign-up, Dashboard & Settings included</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="mock-window">
+            <div class="mw-header">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+            </div>
+            <div class="mw-body">
+              <h3>Project — Launch Plan</h3>
+              <div class="mw-list">
+                <div><strong>Due</strong><span>Nov 30</span></div>
+                <div><strong>Status</strong><span>In progress</span></div>
+              </div>
+              <div class="mw-chart">[mini chart]</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section features-section">
+      <div class="container">
+        <h2>Features</h2>
+        <p class="section-sub">Built for teams who want speed and clarity.</p>
+
+        <div class="feature-cards">
+          <article class="feature-card">
+            <div class="icon">⚡</div>
+            <h3>Realtime Collaboration</h3>
+            <p>Work with your team on the same page at the same time.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon">📊</div>
+            <h3>Analytics Dashboard</h3>
+            <p>Beautiful charts and insights you can act on.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon">🔒</div>
+            <h3>Secure Cloud Storage</h3>
+            <p>Files and assets safely stored and versioned.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section pricing-section">
+      <div class="container">
+        <h2>Pricing</h2>
+        <p class="section-sub">Transparent pricing — simple tiers.</p>
+
+        <div class="pricing-cards">
+          <div class="pricing-card">
+            <h3>Basic</h3>
+            <p class="price">Free</p>
+            <ul>
+              <li>Up to 3 projects</li>
+              <li>5 GB storage</li>
+              <li>Email support</li>
+            </ul>
+            <a href="#signup" class="btn">Start Free</a>
+          </div>
+
+          <div class="pricing-card featured">
+            <h3>Pro</h3>
+            <p class="price">$25 / month</p>
+            <ul>
+              <li>Unlimited projects</li>
+              <li>100 GB storage</li>
+              <li>Priority support</li>
+            </ul>
+            <a href="#signup" class="btn">Start Pro</a>
+          </div>
+
+          <div class="pricing-card">
+            <h3>Enterprise</h3>
+            <p class="price">Contact</p>
+            <ul>
+              <li>Custom limits</li>
+              <li>Dedicated support</li>
+              <li>SLAs</li>
+            </ul>
+            <a href="#contact" class="btn ghost">Contact Sales</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signup (Onboarding entry) -->
+    <section id="signup" class="section auth-section">
+      <div class="container auth-grid">
+        <div class="auth-card">
+          <h2>Create your account</h2>
+          <form id="signupForm" class="auth-form">
+            <input name="name" type="text" placeholder="Full name" required />
+            <input name="email" type="email" placeholder="Email" required />
+            <input name="password" type="password" placeholder="Password" required minlength="6" />
+            <div class="form-row">
+              <label>
+                <input type="checkbox" id="acceptTerms" required /> I agree to terms
+              </label>
+            </div>
+
+            <button class="btn" type="submit">Create account</button>
+            <p class="muted">Already have an account? <a href="#login" data-link>Login</a></p>
+          </form>
+        </div>
+
+        <div class="onboard-card" id="onboardPreview">
+          <h3>Why onboard?</h3>
+          <p>Complete the quick onboarding to set up your profile and first project. You'll be ready to invite teammates in under 2 minutes.</p>
+          <ol>
+            <li>Tell us what you do</li>
+            <li>Create first project</li>
+            <li>Invite teammates</li>
+          </ol>
+          <a href="#onboarding" class="btn ghost" data-link>Try Quick Onboarding</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Login -->
+    <section id="login" class="section auth-section hidden">
+      <div class="container auth-grid">
+        <div class="auth-card">
+          <h2>Login</h2>
+          <form id="loginForm" class="auth-form">
+            <input name="email" type="email" placeholder="Email" required />
+            <input name="password" type="password" placeholder="Password" required />
+            <button class="btn" type="submit">Login</button>
+            <p class="muted">New? <a href="#signup" data-link>Sign up</a></p>
+          </form>
+        </div>
+
+        <div class="onboard-card">
+          <h3>Welcome back</h3>
+          <p>Enter your email and password to continue to your dashboard.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Onboarding Multi-step -->
+    <section id="onboarding" class="section onboarding-section hidden">
+      <div class="container">
+        <div class="onboard-wrapper">
+          <div class="onboard-steps">
+            <div class="step" data-step="1">
+              <h3>Tell us about your team</h3>
+              <form id="step1Form">
+                <label>Company / Team name</label>
+                <input name="team" type="text" placeholder="Team name" required />
+                <label>Role</label>
+                <input name="role" type="text" placeholder="e.g., Product Designer" required />
+                <div class="step-actions">
+                  <button class="btn ghost" data-back>Back</button>
+                  <button class="btn" type="submit">Next</button>
+                </div>
+              </form>
+            </div>
+
+            <div class="step hidden" data-step="2">
+              <h3>Create your first project</h3>
+              <form id="step2Form">
+                <label>Project name</label>
+                <input name="project" type="text" required />
+                <label>Visibility</label>
+                <select name="visibility">
+                  <option>Private</option>
+                  <option>Team</option>
+                </select>
+                <div class="step-actions">
+                  <button class="btn ghost" data-back>Back</button>
+                  <button class="btn" type="submit">Next</button>
+                </div>
+              </form>
+            </div>
+
+            <div class="step hidden" data-step="3">
+              <h3>Invite teammates (optional)</h3>
+              <form id="step3Form">
+                <label>Invite by email</label>
+                <input name="invite" type="email" placeholder="teammate@example.com" />
+                <div class="step-actions">
+                  <button class="btn ghost" data-back>Back</button>
+                  <button class="btn" id="finishOnboard" type="button">Finish</button>
+                </div>
+              </form>
+            </div>
+
+            <div class="step hidden" data-step="4">
+              <h3>All set!</h3>
+              <p>Your account is ready. Go to dashboard to see your project and settings.</p>
+              <div class="step-actions">
+                <a class="btn" href="#dashboard" data-link>Go to Dashboard</a>
+              </div>
+            </div>
+          </div>
+
+          <aside class="onboard-progress">
+            <h4>Onboarding Progress</h4>
+            <ol id="progressList">
+              <li class="active">Team</li>
+              <li>Project</li>
+              <li>Invite</li>
+              <li>Done</li>
+            </ol>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dashboard -->
+    <section id="dashboard" class="section dashboard-section hidden">
+      <div class="container">
+        <div class="dash-top">
+          <h2 id="dashWelcome">Welcome, User</h2>
+          <div class="dash-actions">
+            <a href="#settings" class="btn ghost" data-link>Settings</a>
+            <button class="btn" id="logoutBtn">Logout</button>
+          </div>
+        </div>
+
+        <div class="dash-grid">
+          <div class="card">
+            <h3>Active Projects</h3>
+            <ul id="projectList">
+              <!-- injected -->
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Upcoming</h3>
+            <div id="upcoming">No upcoming events</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Settings -->
+    <section id="settings" class="section settings-section hidden">
+      <div class="container">
+        <h2>Profile & Preferences</h2>
+        <form id="settingsForm" class="settings-form">
+          <input name="displayName" type="text" placeholder="Display name" />
+          <input name="email" type="email" placeholder="Email" />
+          <label>Theme</label>
+          <select name="theme">
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+          </select>
+
+          <button class="btn" type="submit">Save Settings</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer section">
+      <div class="container">
+        <div class="footer-inner">
+          <div>© <span id="year"></span> SuperSaaS</div>
+          <div class="foot-links">
+            <a href="#privacy" data-link>Privacy</a>
+            <a href="#tos" data-link>Terms</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

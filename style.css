@@ -1,0 +1,744 @@
+/* Base */
+:root {
+    --accent: #ff4b2b;
+    --muted: #6b7280;
+    --bg: #ffffff;
+    --card: #f4f6f8;
+    --max: 1100px;
+    --radius: 12px;
+    --glass: rgba(255, 255, 255, 0.7);
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    color: #0f172a;
+    background: linear-gradient(180deg, #a6c6e7, #b3b4b8);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    height: 100vh;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 28px 0;
+}
+
+/* NAV */
+.navbar {
+    background: rgba(255, 255, 255, 0.6);
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid rgba(15, 23, 42, 0.04);
+    z-index: 50;
+}
+
+.nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #0f172a;
+}
+
+/* Links */
+.nav-links {
+    display: flex;
+    gap: 14px;
+    align-items: center
+}
+
+.nav-links a {
+    color: var(--muted);
+    text-decoration: none;
+    padding: 8px
+}
+
+.nav-links a.cta {
+    background: var(--accent);
+    color: #fff;
+    border-radius: 8px;
+    padding: 8px 12px
+}
+
+.hamburger {
+    display: none;
+    background: none;
+    border: 0;
+    font-size: 20px
+}
+
+/* HERO */
+.hero-section {
+    padding: 60px 0
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 420px;
+    gap: 40px;
+    align-items: center
+}
+
+.hero-title {
+    font-size: 2.1rem;
+    margin: 0 0 12px
+}
+
+.lead {
+    color: var(--muted);
+    margin: 0 0 18px
+}
+
+.hero-ctas {
+    display: flex;
+    gap: 12px
+}
+
+.btn {
+    background: var(--accent);
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 10px;
+    text-decoration: none;
+    border: 0;
+    cursor: pointer;
+    display: inline-block
+}
+
+.btn.ghost {
+    background: transparent;
+    color: var(--accent);
+    border: 1px solid rgba(15, 23, 42, 0.06)
+}
+
+.highlights {
+    margin-top: 16px;
+    list-style: disc;
+    padding-left: 18px;
+    color: var(--muted)
+}
+
+/* Mock window */
+.mock-window {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.06);
+    padding: 16px;
+    border: 1px solid rgba(15, 23, 42, 0.03)
+}
+
+.mw-header {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 12px
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block
+}
+
+.red {
+    background: #ff5f56
+}
+
+.yellow {
+    background: #ffbd2e
+}
+
+.green {
+    background: #27c93f
+}
+
+.mw-body h3 {
+    margin: 0 0 8px
+}
+
+.mw-list {
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+    color: var(--muted)
+}
+
+.mw-chart {
+    height: 80px;
+    background: linear-gradient(90deg, #eef2ff, #fff);
+    margin-top: 12px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--muted)
+}
+
+/* FEATURES */
+.features-section {
+    padding: 40px 0
+}
+
+.section-sub {
+    color: var(--muted);
+    margin-bottom: 18px
+}
+
+.feature-cards {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap
+}
+
+.feature-card {
+    background: var(--card);
+    padding: 18px;
+    border-radius: 10px;
+    flex: 1 1 200px;
+    min-width: 200px
+}
+
+.feature-card .icon {
+    font-size: 22px;
+    margin-bottom: 10px
+}
+
+/* PRICING */
+.pricing-section {
+    padding: 44px 0
+}
+
+.pricing-cards {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    justify-content: center
+}
+
+.pricing-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 18px;
+    border: 1px solid rgba(15, 23, 42, 0.04);
+    width: 260px;
+    text-align: center
+}
+
+.pricing-card.featured {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06)
+}
+
+.price {
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin: 8px 0
+}
+
+/* =============================
+   AUTH BASE STYLES
+============================= */
+
+.auth-section {
+    padding: 40px 0;
+}
+
+.auth-grid {
+    display: grid;
+    grid-template-columns: 1fr 360px;
+    gap: 20px;
+    align-items: start;
+}
+
+.auth-card {
+    width: 700px;
+    background: linear-gradient(180deg, #e3f2fd, #ffffff);
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid rgba(15, 23, 42, 0.04);
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.06);
+    margin-bottom: 20px;
+}
+
+.onboard-card {
+    background: linear-gradient(180deg, #fff, #fbfdff);
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid rgba(15, 23, 42, 0.03);
+}
+
+/* Inputs */
+.auth-form input,
+.auth-form select,
+.settings-form input,
+.settings-form select {
+    width: 50%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+/* Muted text */
+.form-row {
+    margin: 8px 0;
+    color: var(--muted);
+}
+
+.muted {
+    color: var(--muted);
+    font-size: 24px;
+}
+
+/* =============================
+   CUSTOM CHECKBOX
+============================= */
+
+.form-row label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #555;
+}
+
+.form-row input[type="checkbox"] {
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    border: 2px solid #4e54c8;
+    border-radius: 4px;
+    cursor: pointer;
+    position: relative;
+    transition: 0.25s;
+}
+
+.form-row input[type="checkbox"]:checked {
+    background: #4e54c8;
+    border-color: #4e54c8;
+}
+
+.form-row input[type="checkbox"]:checked::after {
+    content: "✔";
+    font-size: 12px;
+    color: white;
+    position: absolute;
+    top: -2px;
+    left: 3px;
+}
+
+
+/* =============================
+   RESPONSIVE DESIGN
+============================= */
+
+/* -------- Laptop (Below 1200px) -------- */
+@media (max-width: 1200px) {
+    .auth-card {
+        width: 100%;
+    }
+}
+
+/* -------- Tablet (Below 1024px) -------- */
+@media (max-width: 1024px) {
+    .auth-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .auth-card,
+    .onboard-card {
+        width: 100%;
+    }
+
+    .auth-form input,
+    .auth-form select {
+        width: 70%;
+    }
+}
+
+/* -------- Mobile Large (Below 768px) -------- */
+@media (max-width: 768px) {
+    .auth-section {
+        padding: 20px 0;
+    }
+
+    .auth-card,
+    .onboard-card {
+        padding: 16px;
+    }
+
+    .auth-form input,
+    .auth-form select {
+        width: 100%;
+    }
+
+    .muted {
+        font-size: 18px;
+    }
+}
+
+/* -------- Mobile Small (Below 480px) -------- */
+@media (max-width: 480px) {
+    .auth-card,
+    .onboard-card {
+        padding: 12px;
+    }
+
+    .auth-form input,
+    .auth-form select {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    button.btn {
+        width: 100%;
+        padding: 12px;
+        font-size: 16px;
+    }
+}
+
+
+
+
+/* AUTH
+.auth-section {
+    padding: 40px 0
+}
+
+.auth-grid {
+    display: grid;
+    grid-template-columns: 1fr 360px;
+    gap: 20px;
+    align-items: start
+}
+
+.auth-card {
+    width: 700px;
+    background: hsl(192, 25%, 88%);
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid rgba(15, 23, 42, 0.04);
+    box-shadow: 0 8px 28px rgba(15, 23, 42, 0.06);
+    margin-bottom: 20px;
+    background: linear-gradient(180deg, #e3f2fd, #ffffff);
+    
+}
+
+.onboard-card {
+    background: linear-gradient(180deg, #fff, #fbfdff);
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid rgba(15, 23, 42, 0.03);
+}
+
+.auth-form input,
+.auth-form select,
+.settings-form input,
+.settings-form select {
+    width: 50%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid rgba(15, 23, 42, 0.06)
+}
+
+.form-row {
+    margin: 8px 0;
+    color: var(--muted)
+}
+
+.muted {
+    color: var(--muted);
+    font-size: 24px
+} */
+
+/* ONBOARDING */
+.onboarding-section {
+    padding: 40px 0;
+    background: linear-gradient(180deg, #fff, #f9fafb)
+}
+
+.onboard-wrapper {
+    display: flex;
+    gap: 20px
+}
+
+.onboard-steps {
+    flex: 1;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid rgba(15, 23, 42, 0.04)
+}
+
+.onboard-progress {
+    width: 220px;
+    background: transparent
+}
+
+.step {
+    padding: 12px
+}
+
+.step-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+    margin-top: 12px
+}
+
+.step.hidden {
+    display: none
+}
+
+.onboard-progress ol {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    color: var(--muted)
+}
+
+.onboard-progress li {
+    padding: 8px 0
+}
+
+.onboard-progress li.active {
+    color: var(--accent);
+    font-weight: 600
+}
+
+/* DASHBOARD */
+.dashboard-section {
+    padding: 40px 0
+}
+
+.dash-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+.dash-grid {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 16px;
+    margin-top: 20px
+}
+
+.card {
+    background: #fff;
+    padding: 16px;
+    border-radius: 12px;
+    border: 1px solid rgba(15, 23, 42, 0.04)
+}
+
+/* SETTINGS */
+.settings-form {
+    max-width: 420px;
+    background: #fff;
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid rgba(15, 23, 42, 0.04)
+}
+
+/* FOOTER */
+.footer {
+    padding: 24px 0;
+    background: transparent;
+    border-top: 1px solid rgba(15, 23, 42, 0.03)
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--muted)
+}
+
+/* Utilities & small screens */
+.hidden {
+    display: none
+}
+
+@media (max-width:900px) {
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 20px
+    }
+
+    .auth-grid {
+        grid-template-columns: 1fr;
+        gap: 12px
+    }
+
+    .onboard-wrapper {
+        flex-direction: column
+    }
+
+    .nav-links {
+        display: none
+    }
+
+    .hamburger {
+        display: block
+    }
+}
+/* ===================================================
+      FULL RESPONSIVENESS FOR MOBILE / TABLET / LAPTOP
+=================================================== */
+
+/* ----------- Laptop & Medium Screens (Below 1200px) ----------- */
+@media (max-width: 1200px) {
+    .dash-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .settings-form {
+        width: 100%;
+    }
+
+    .onboard-progress {
+        width: 180px;
+    }
+}
+
+/* ----------- Tablet Landscape (Below 1024px) ----------- */
+@media (max-width: 1024px) {
+    .onboard-wrapper {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .onboard-progress {
+        width: 100%;
+        background: #fff;
+        padding: 16px;
+        border-radius: 12px;
+        border: 1px solid rgba(15, 23, 42, 0.04);
+    }
+
+    .dash-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .dash-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-inner {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+}
+
+/* ----------- Tablet Portrait (Below 768px) ----------- */
+@media (max-width: 768px) {
+    .onboard-steps {
+        padding: 16px;
+    }
+
+    .step {
+        padding: 10px;
+    }
+
+    .settings-form {
+        max-width: 100%;
+        padding: 16px;
+    }
+
+    .dashboard-section,
+    .onboarding-section {
+        padding: 24px 0;
+    }
+
+    .card {
+        padding: 12px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+    }
+}
+
+/* ----------- Mobile Large (Below 600px) ----------- */
+@media (max-width: 600px) {
+    .step-actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .step-actions button {
+        width: 100%;
+    }
+
+    .onboard-progress li {
+        padding: 6px 0;
+        font-size: 14px;
+    }
+
+    .dash-top h2 {
+        font-size: 20px;
+    }
+
+    .footer-inner {
+        font-size: 14px;
+    }
+}
+
+/* ----------- Mobile Small (Below 480px) ----------- */
+@media (max-width: 480px) {
+    .onboard-steps,
+    .onboard-progress {
+        padding: 12px;
+    }
+
+    .onboard-progress li {
+        font-size: 13px;
+    }
+
+    .step {
+        padding: 8px;
+    }
+
+    .dashboard-section {
+        padding: 20px 0;
+    }
+
+    .card {
+        padding: 10px;
+    }
+
+    button.btn {
+        width: 100%;
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    .settings-form input,
+    .settings-form select {
+        width: 100%;
+        font-size: 14px;
+    }
+}
